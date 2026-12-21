@@ -1,0 +1,9 @@
+So phan tu: 5
+Mang sau khi sap xep: 1 2 3 4 5 
+
+So phan tu: 3
+Mang sau khi sap xep: 7 8 9 
+
+So phan tu: 4
+Mang sau khi sap xep: -1 0 2 5 
+

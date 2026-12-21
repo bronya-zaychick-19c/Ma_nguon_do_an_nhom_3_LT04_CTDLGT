@@ -1,0 +1,14 @@
+So dia: 3
+Di chuyen dia 1 tu A sang C
+Di chuyen dia 2 tu A sang B
+Di chuyen dia 1 tu C sang B
+Di chuyen dia 3 tu A sang C
+Di chuyen dia 1 tu B sang A
+Di chuyen dia 2 tu B sang C
+Di chuyen dia 1 tu A sang C
+
+So dia: 2
+Di chuyen dia 1 tu A sang B
+Di chuyen dia 2 tu A sang C
+Di chuyen dia 1 tu B sang C
+

@@ -1,0 +1,48 @@
+Bieu thuc hau to: 5 3 + 2 *
+Buoc 1: doc so 5 -> push
+   Stack: [5]
+Buoc 2: doc so 3 -> push
+   Stack: [5, 3]
+Buoc 3: gap '+' -> pop 3 va 5, tinh 5 + 3 = 8 -> push
+   Stack: [8]
+Buoc 4: doc so 2 -> push
+   Stack: [8, 2]
+Buoc 5: gap '*' -> pop 2 va 8, tinh 8 * 2 = 16 -> push
+   Stack: [16]
+=> KET QUA = 16
+
+Bieu thuc hau to: 10 2 /
+Buoc 1: doc so 10 -> push
+   Stack: [10]
+Buoc 2: doc so 2 -> push
+   Stack: [10, 2]
+Buoc 3: gap '/' -> pop 2 va 10, tinh 10 / 2 = 5 -> push
+   Stack: [5]
+=> KET QUA = 5
+
+Bieu thuc hau to: 3 4 + 6 * 7 -
+Buoc 1: doc so 3 -> push
+   Stack: [3]
+Buoc 2: doc so 4 -> push
+   Stack: [3, 4]
+Buoc 3: gap '+' -> pop 4 va 3, tinh 3 + 4 = 7 -> push
+   Stack: [7]
+Buoc 4: doc so 6 -> push
+   Stack: [7, 6]
+Buoc 5: gap '*' -> pop 6 va 7, tinh 7 * 6 = 42 -> push
+   Stack: [42]
+Buoc 6: doc so 7 -> push
+   Stack: [42, 7]
+Buoc 7: gap '-' -> pop 7 va 42, tinh 42 - 7 = 35 -> push
+   Stack: [35]
+=> KET QUA = 35
+
+Bieu thuc hau to: 10 2 /
+Buoc 1: doc so 10 -> push
+   Stack: [10]
+Buoc 2: doc so 2 -> push
+   Stack: [10, 2]
+Buoc 3: gap '/' -> pop 2 va 10, tinh 10 / 2 = 5 -> push
+   Stack: [5]
+=> KET QUA = 5
+
